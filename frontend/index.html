@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MetalChain</title>
+    <meta
+      name="description"
+      content="MetalChain helps users learn precious metals, simulate trades, and explore AI-assisted portfolio insights."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Sans+3:wght@400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <nav class="topbar">
+          <div class="brand">
+            <span class="brand-mark">MC</span>
+            <div>
+              <p class="eyebrow">MetalChain</p>
+              <h1>Learn metals with confidence before you ever place a trade.</h1>
+            </div>
+          </div>
+          <a class="ghost-link" href="#workspace">Open demo workspace</a>
+        </nav>
+
+        <div class="hero-grid">
+          <section class="hero-copy">
+            <div class="status-strip">
+              <span class="status-chip">AI lesson coach active</span>
+              <span class="status-chip">offline queue healthy</span>
+            </div>
+            <p class="hero-kicker">Education-first. Simulation-first. AI-assisted.</p>
+            <p class="hero-text">
+              MetalChain turns gold and silver education into a guided product experience with
+              clear explanations, market context, and beginner-safe portfolio coaching.
+            </p>
+            <div class="hero-actions">
+              <a class="button primary" href="#workspace">Explore dashboard</a>
+              <a class="button secondary" href="#ai-lab">See AI features</a>
+            </div>
+            <ul class="hero-points">
+              <li>Offline-aware learning flows</li>
+              <li>Simulated trades and portfolio tracking</li>
+              <li>Plain-language AI market and risk summaries</li>
+            </ul>
+          </section>
+
+          <aside class="hero-visual">
+            <div class="hero-card hero-card-main">
+              <p class="card-label">Today’s learning focus</p>
+              <h2>Why precious metals behave differently from equities</h2>
+              <p>
+                AI lesson coach recommends a 6-minute primer, one glossary drill, and a caution on
+                reacting to short-term price spikes.
+              </p>
+              <div class="stat-row">
+                <div>
+                  <span class="stat-value">82%</span>
+                  <span class="stat-label">lesson streak</span>
+                </div>
+                <div>
+                  <span class="stat-value">3</span>
+                  <span class="stat-label">queued offline actions</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-card hero-card-mini">
+              <div class="mini-topline">
+                <span class="mini-dot"></span>
+                <span>AI confidence panel</span>
+              </div>
+              <div class="confidence-meter" aria-hidden="true">
+                <span class="confidence-fill"></span>
+              </div>
+              <div class="mini-grid">
+                <div>
+                  <strong>Low risk bias</strong>
+                  <p>Guidance is tilted toward beginner education.</p>
+                </div>
+                <div>
+                  <strong>Clear guardrails</strong>
+                  <p>No buy or sell pressure, only simulated context.</p>
+                </div>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </header>
+
+      <section class="signal-strip" aria-label="Key platform signals">
+        <article class="signal-card">
+          <span class="signal-value">12</span>
+          <span class="signal-label">guided lessons mapped to portfolio behavior</span>
+        </article>
+        <article class="signal-card">
+          <span class="signal-value">2.4s</span>
+          <span class="signal-label">average time to read an AI market brief</span>
+        </article>
+        <article class="signal-card">
+          <span class="signal-value">94%</span>
+          <span class="signal-label">of the interface remains useful in low-connectivity mode</span>
+        </article>
+      </section>
+
+      <main id="workspace">
+        <section class="section-heading">
+          <p class="eyebrow">Demo Workspace</p>
+          <h2>Frontend prototype backed by lightweight sample data</h2>
+          <p>
+            The cards below are hydrated from `app.js` and mirror the backend response shapes so
+            the repo has a coherent starter path.
+          </p>
+        </section>
+
+        <section class="dashboard-grid">
+          <article class="panel panel-highlight">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">AI Brief</p>
+                <h3>Portfolio explanation</h3>
+              </div>
+              <span class="pill">simulation mode</span>
+            </div>
+            <p id="ai-summary" class="lead-copy">Loading AI summary...</p>
+          </article>
+
+          <article class="panel">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Market Snapshot</p>
+                <h3>Gold and silver prices</h3>
+              </div>
+              <span id="market-timestamp" class="muted">Refreshing...</span>
+            </div>
+            <div id="market-cards" class="market-cards"></div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Learning Queue</p>
+                <h3>Recommended lessons</h3>
+              </div>
+              <span class="pill subtle">AI curated</span>
+            </div>
+            <div id="lesson-list" class="stack-list"></div>
+          </article>
+
+          <article class="panel">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Simulation Log</p>
+                <h3>Queued actions</h3>
+              </div>
+              <span class="pill subtle">offline-ready</span>
+            </div>
+            <div id="queued-actions" class="stack-list"></div>
+          </article>
+        </section>
+
+        <section class="story-grid">
+          <article class="story-panel story-panel-dark">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Learning Path</p>
+                <h3>What the next 7 days can look like</h3>
+              </div>
+              <span class="pill">beginner journey</span>
+            </div>
+            <div id="learning-path" class="timeline-list"></div>
+          </article>
+
+          <article class="story-panel story-panel-light">
+            <div class="panel-heading">
+              <div>
+                <p class="eyebrow">Trust Layer</p>
+                <h3>How MetalChain keeps AI guidance grounded</h3>
+              </div>
+              <span class="pill subtle">design principle</span>
+            </div>
+            <div id="guardrail-list" class="guardrail-grid"></div>
+          </article>
+        </section>
+
+        <section id="ai-lab" class="feature-band">
+          <div class="section-heading compact">
+            <p class="eyebrow">AI Feature Lab</p>
+            <h2>Safe AI features that support learning instead of pushing speculation</h2>
+          </div>
+
+          <div class="feature-grid">
+            <article class="feature-card">
+              <h3>Beginner explainer</h3>
+              <p>Turns volatility, spreads, and allocation into plain-language guidance.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Portfolio interpreter</h3>
+              <p>Explains what changed, why it changed, and where a learner may be overexposed.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Lesson coach</h3>
+              <p>Recommends the next module based on quiz performance and reading history.</p>
+            </article>
+            <article class="feature-card">
+              <h3>Offline sync helper</h3>
+              <p>Summarizes queued simulated actions before they are synced back online.</p>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./app.js"></script>
+  </body>
+</html>

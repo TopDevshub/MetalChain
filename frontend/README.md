@@ -1,18 +1,17 @@
 # Frontend
 
-This directory will contain the user-facing frontend.
+MetalChain now includes a polished static prototype built with plain HTML, CSS, and JavaScript.
 
-Suggested first milestones:
+Current highlights:
 
-- landing page
-- onboarding
-- education lesson pages
-- market dashboard
-- paper trading experience
-- portfolio view
+- onboarding-style hero section
+- AI-assisted learning and portfolio messaging
+- market snapshot cards
+- lesson recommendations
+- offline action queue preview
 
-Recommended stack:
+Run locally:
 
-- Next.js
-- React
-- TypeScript
+```bash
+npm run --workspace frontend start
+```

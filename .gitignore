@@ -142,6 +142,8 @@ vite.config.ts.timestamp-*
 
 # build outputs
 build/
+smart-contract/target/
+smart-contract/test_snapshots/
 
 # editor files
 .DS_Store

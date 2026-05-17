@@ -1,16 +1,21 @@
 # Smart Contract
 
-This directory is reserved for Soroban smart contract prototypes and experiments.
+This workspace now contains a Soroban-oriented starter contract in `src/lib.rs`.
 
-Important:
+Current behavior:
 
-- do not block the MVP on contract development
-- keep contracts decoupled from paper trading flows
-- document assumptions and limitations clearly
+- initializes simulated asset metadata
+- supports admin-authorized minting
+- supports holder transfers
+- supports account freezing
+- exposes holder position views
 
-Potential future modules:
+Important constraint:
 
-- asset token primitives
-- issuance rules
-- redemption rules
-- transfer controls
+- the contract is for simulation-oriented architecture work only and does not represent real custody, issuance, or redemption approval
+
+Suggested check:
+
+```bash
+cargo test
+```

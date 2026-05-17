@@ -7,6 +7,7 @@ The project combines:
 - financial education
 - portfolio tracking
 - paper trading for MVP validation
+- AI-assisted learning and portfolio guidance
 - future support for tokenized precious metals on Stellar/Soroban
 - mobile-first and low-connectivity design principles
 
@@ -32,7 +33,32 @@ The first milestone prioritizes simulation over real-asset custody.
 - Track live or delayed market prices
 - Practice paper trading
 - View portfolio performance
+- deliver AI-powered onboarding, explanations, and learning support
 - Prepare wallet and token modules behind clear interfaces
+
+## AI Feature Direction
+
+MetalChain can use AI to make precious-metals education simpler, safer, and more personalized without turning the product into a hype-driven trading assistant.
+
+Planned AI-oriented capabilities include:
+
+- AI onboarding assistant for explaining gold, silver, risk, and platform concepts in simple language
+- lesson summaries and concept breakdowns for beginners who need faster understanding
+- quiz and study recommendations based on what a learner has completed or struggled with
+- portfolio insights that explain simulated gains, losses, allocation balance, and market moves in plain English
+- educational market commentary focused on context and learning, not aggressive buy or sell signals
+- multilingual and low-literacy support through simplified explanations and future voice-friendly experiences
+- offline-first AI workflows where key prompts, cached guidance, or queued requests can be synced when connectivity returns
+
+## AI Guardrails
+
+Any AI functionality should follow the project's core principles:
+
+- education before speculation
+- explanations before recommendations
+- simulation before real-money decision support
+- clear disclosure when content is AI-generated
+- human review for compliance-sensitive or regulated workflows
 
 ## Proposed Stack
 
@@ -71,6 +97,7 @@ The first milestone prioritizes simulation over real-asset custody.
 - education before speculation
 - simulation before custody
 - accessibility over complexity
+- responsible AI for guidance and clarity
 - modular blockchain integration
 - transparent community collaboration
 

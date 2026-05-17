@@ -1,18 +1,23 @@
 # Backend
 
-This directory will contain the backend services for MetalChain.
+MetalChain now includes a lightweight Node API starter in `src/server.js`.
 
-Suggested first responsibilities:
+Available endpoints:
 
-- user profiles
-- education content delivery
-- market data adapters
-- simulated trade execution
-- portfolio calculations
-- offline sync endpoints
+- `GET /health`
+- `GET /api/lessons`
+- `GET /api/market`
+- `GET /api/portfolio`
+- `GET /api/ai/insights`
 
-Recommended stack:
+Current design goals:
 
-- Node.js
-- TypeScript
-- PostgreSQL
+- keep responses educational and simulation-safe
+- mirror the product architecture from `docs/architecture.md`
+- make it easy to swap in real data adapters later
+
+Run locally:
+
+```bash
+npm run --workspace backend start
+```

@@ -11,5 +11,11 @@
   ],
   "engines": {
     "node": ">=20.0.0"
+  },
+  "scripts": {
+    "frontend:start": "npm run --workspace frontend start",
+    "frontend:check": "npm run --workspace frontend check",
+    "backend:start": "npm run --workspace backend start",
+    "backend:check": "npm run --workspace backend check"
   }
 }
